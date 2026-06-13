@@ -1,0 +1,231 @@
+.signup-page {
+  min-height: calc(100svh - var(--nav-h));
+  background: var(--cream);
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 28px 16px 80px;
+}
+.signup-card {
+  width: 100%;
+  max-width: 440px;
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: 0 8px 40px rgba(26,77,46,0.12);
+  padding: 32px 28px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.signup-logo-wrap { margin-bottom: 14px; }
+.signup-logo {
+  width: 52px; height: 52px;
+  background: var(--green-deep);
+  border-radius: 14px;
+  color: #fff;
+  font-family: 'Playfair Display', serif;
+  font-size: 16px; font-weight: 800;
+  display: flex; align-items: center; justify-content: center;
+}
+.signup-title {
+  font-size: 1.45rem;
+  color: var(--green-deep);
+  margin-bottom: 4px;
+  text-align: center;
+}
+.signup-sub {
+  font-size: 13px;
+  color: #6b7280;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.signup-form { width: 100%; display: flex; flex-direction: column; gap: 12px; }
+
+.signup-section-head {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--green-deep);
+  margin-top: 6px;
+  padding-bottom: 6px;
+  border-bottom: 1.5px solid var(--green-pale);
+}
+
+/* Role grid */
+.role-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.role-card {
+  background: #fff;
+  border: 2px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 14px 8px;
+  text-align: center;
+  cursor: pointer;
+  transition: all .2s;
+  font-family: 'DM Sans', sans-serif;
+}
+.role-card:hover { border-color: var(--green-mid); }
+.role-card.selected {
+  border-color: var(--green-deep);
+  background: var(--green-pale);
+}
+.role-icon { font-size: 26px; margin-bottom: 4px; }
+.role-name { font-weight: 700; font-size: 13px; color: #1a1a1a; }
+.role-sub { font-size: 11px; color: #6b7280; margin-top: 2px; }
+
+.signup-field { display: flex; flex-direction: column; gap: 4px; }
+.signup-label { font-size: 13px; font-weight: 600; color: #374151; }
+
+.signup-input {
+  width: 100%;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 12px 14px;
+  font-size: 14px;
+  font-family: 'DM Sans', sans-serif;
+  color: #1a1a1a;
+  background: #fff;
+  outline: none;
+  transition: border-color .2s;
+  min-height: 48px;
+}
+.signup-input:focus { border-color: var(--green-mid); }
+.signup-input.no-border { border: none !important; outline: none !important; flex: 1; }
+
+.signup-input-group {
+  display: flex;
+  align-items: center;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #fff;
+  transition: border-color .2s;
+}
+.signup-input-group:focus-within { border-color: var(--green-mid); }
+
+.signup-prefix {
+  padding: 0 12px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #6b7280;
+  border-right: 1.5px solid #e2e8f0;
+  background: #f9fafb;
+  height: 48px;
+  display: flex; align-items: center; gap: 5px;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.signup-show-btn {
+  background: none;
+  border: none;
+  padding: 0 12px;
+  color: #9ca3af;
+  cursor: pointer;
+  font-size: 14px;
+  min-height: 48px;
+}
+
+.signup-pin-check {
+  padding: 0 12px;
+  color: #16a34a;
+  font-size: 16px;
+  display: flex; align-items: center;
+}
+
+.signup-hint {
+  font-size: 11.5px;
+  color: #6b7280;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 2px;
+}
+
+.signup-error {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 13px;
+  color: #ef4444;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.signup-submit-btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 12px;
+  border: none;
+  background: var(--green-deep);
+  color: #fff;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  transition: background .2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 50px;
+  margin-top: 4px;
+}
+.signup-submit-btn:hover:not(:disabled) { background: var(--green-mid); }
+.signup-submit-btn:disabled { opacity: .7; cursor: not-allowed; }
+
+.signup-footer-row {
+  margin-top: 16px;
+  font-size: 13px;
+  color: #6b7280;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.signup-link {
+  color: var(--green-mid);
+  font-weight: 700;
+  text-decoration: none;
+}
+.signup-link:hover { text-decoration: underline; }
+.signup-link-btn {
+  background: none;
+  border: none;
+  color: var(--green-mid);
+  font-weight: 700;
+  cursor: pointer;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  padding: 0;
+}
+
+/* OTP digits (shared with login) */
+.otp-row { display: flex; gap: 8px; }
+.otp-digit {
+  width: 46px; height: 52px;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 10px;
+  text-align: center;
+  font-size: 20px;
+  font-weight: 700;
+  outline: none;
+  font-family: 'DM Sans', sans-serif;
+  color: var(--green-deep);
+}
+.otp-digit:focus { border-color: var(--green-mid); }
+
+select.signup-input.no-border { cursor: pointer; }
+
+@media (max-width: 400px) {
+  .signup-card { padding: 24px 16px 20px; }
+  .role-grid { gap: 8px; }
+  .role-icon { font-size: 22px; }
+}
